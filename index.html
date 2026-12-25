@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Christmas Surprise ❤️</title>
+<meta name="claude:search" content="A romantic interactive Christmas greeting. Open the surprise to read a letter, with falling snow, twinkling lights, a tree and optional music.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#5c0a16;--green:#0e3527;--gold:#e6c16a;--white:#fbf5e9;--ink:#3a1a18;box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+html{background:var(--green)}
+body{min-height:100vh;font:500 1.22rem/1.65 "Cormorant Garamond",Georgia,serif;color:var(--white);background:radial-gradient(circle at 50% 0,#8d1526,var(--red) 40%,var(--green));text-align:center;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.lights{display:flex;justify-content:space-between;padding:0 6px;border-top:1px solid #ffffff40}
+.lights i{width:9px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:tw 2.4s var(--d) infinite}
+@keyframes tw{50%{opacity:.3}}
+section{display:none;max-width:560px;margin:auto;padding:28px 20px 110px}
+section.on{display:block;animation:in 1.2s ease both}
+@keyframes in{from{opacity:0;transform:translateY(22px) scale(.97)}}
+h1,h2{font:400 clamp(2.5rem,11vw,3.8rem)/1.25 "Great Vibes",cursive;color:var(--gold);text-shadow:0 0 20px #e6c16a55;margin:14px 0}
+svg{width:190px;max-width:60%;display:block;margin:auto}
+.orn{animation:tw 2s infinite}
+button{font:600 1.15rem "Cormorant Garamond",Georgia,serif;cursor:pointer;border-radius:50px;border:1px solid #fff3c4;background:linear-gradient(135deg,#f6dc96,#c99b3d);color:#3a0a10;padding:15px 28px;margin-top:26px;box-shadow:0 6px 24px #0007;transition:transform .2s}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.letter{background:var(--white);color:var(--ink);text-align:left;padding:30px 24px;border-radius:6px;outline:1px solid var(--gold);outline-offset:-9px;box-shadow:0 20px 50px #0008}
+.letter p{margin-bottom:1em}
+.sign{font:400 2rem/1.4 "Great Vibes",cursive;color:#8d1526}
+.big{font-size:1.4rem}
+.heart{font-size:5rem;animation:beat 1.6s infinite}
+@keyframes beat{15%,45%{transform:scale(1.15)}30%{transform:scale(1)}}
+#music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9;margin:0;padding:10px 18px;font-size:1rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}canvas{display:none}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="lights" id="lights" aria-hidden="true"></div>
+
+<main>
+<section class="on" id="s1">
+<svg viewBox="0 0 200 230" aria-label="Christmas tree with a glowing star">
+<path fill="#7a4a24" d="M88 190h24v32H88z"/>
+<path fill="#1f6b45" d="M100 35 148 100H52Z"/><path fill="#185a39" d="M100 70 166 147H34Z"/><path fill="#124a2e" d="M100 110 184 195H16Z"/>
+<path fill="none" stroke="#e6c16a" stroke-width="3" d="M72 98q30 16 58-2M55 143q45 22 92-4M38 188q62 20 124-6"/>
+<g class="orn" fill="#ff4d5e"><circle cx="90" cy="80" r="6"/><circle cx="125" cy="132" r="7"/><circle cx="62" cy="178" r="7"/></g>
+<g class="orn" style="animation-delay:1s" fill="#ffe29a"><circle cx="112" cy="97" r="5"/><circle cx="78" cy="132" r="6"/><circle cx="138" cy="180" r="7"/></g>
+<path class="orn" fill="#ffe08a" style="filter:drop-shadow(0 0 8px #ffd45c)" d="m100 8 8 18 20 2-15 13 4 20-17-10-17 10 4-20-15-13 20-2Z"/>
+</svg>
+<h1>Merry Christmas, My Mama Bear ❤️🎄</h1>
+<p class="big">I have a little Christmas surprise for you. Made with love, especially for you.</p>
+<button data-go="s2">Open Your Christmas Surprise ❤️</button>
+</section>
+
+<section id="s2">
+<div class="letter">
+<p class="sign">My Dearest Donna, My Mama Bear,</p>
+<p>Merry Christmas, sweetheart. ❤️</p>
+<p>I wish I could be right beside you today, holding your hands, looking into your eyes, and reminding you how special you are to me.</p>
+<p>Even though distance separates us, it doesn’t change what you mean to me. You are someone I cherish deeply, and I am grateful for the love, warmth, and happiness you bring into my life.</p>
+<p>This Christmas, I want you to remember that you are loved, appreciated, and treasured. I pray that God fills your heart with peace, your home with happiness, and your life with countless reasons to smile.</p>
+<p>I may not have the perfect words to describe everything I feel, but I hope you never doubt how much you mean to me.</p>
+<p>One day, I hope we will celebrate Christmas together, creating beautiful memories instead of counting the miles between us.</p>
+<p>Until then, please accept this little surprise as a reminder that someone is thinking of you, missing you, and sending you all his love.</p>
+<p>Merry Christmas, my beautiful Donna. ❤️</p>
+<p class="sign">Forever yours,<br>Your Love ❤️</p>
+</div>
+<button data-go="s3">Play Our Christmas Moment</button>
+</section>
+
+<section id="s3">
+<div class="heart">🎁</div>
+<h2>Our Christmas Moment</h2>
+<p class="big">Close your eyes for a moment, Mama Bear. Picture us by the tree, the lights glowing, your hand in mine, and no miles between us. I’m holding on to that picture until the day it’s real. ❤️</p>
+<button data-go="s4">One last thing ✨</button>
+</section>
+
+<section id="s4">
+<div class="heart">❤️</div>
+<h2>You are my favourite Christmas blessing, Mama Bear. ❤️</h2>
+<button data-go="s1">Open it again 🎄</button>
+</section>
+</main>
+
+<button id="music" aria-pressed="false">♪ Play music</button>
+
+<script>
+const $=id=>document.getElementById(id);
+['#ff4d5e','#ffd45c','#4ddc8b','#fbf5e9'].concat(['#ff4d5e','#ffd45c','#4ddc8b','#fbf5e9'],['#ff4d5e','#ffd45c','#4ddc8b','#fbf5e9']).forEach((c,i)=>{
+  const b=document.createElement('i');b.style.cssText=`--c:${c};--d:${i%4*.6}s`;$('lights').append(b);
+});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{
+  document.querySelector('section.on').classList.remove('on');
+  $(b.dataset.go).classList.add('on');
+  scrollTo(0,0);
+});
+
+const cv=$('snow'),x=cv.getContext('2d');
+let W,H;
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+size();addEventListener('resize',size);
+const flakes=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.3+.7,s:Math.random()*.8+.3}));
+(function snow(){
+  x.clearRect(0,0,W,H);x.fillStyle='#ffffffbb';
+  for(const f of flakes){
+    f.y+=f.s;f.x+=Math.sin(f.y/45)*.35;
+    if(f.y>H){f.y=-5;f.x=Math.random()*W}
+    x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill();
+  }
+  requestAnimationFrame(snow);
+})();
+
+// Silent Night (public domain), played as a soft music box: [semitones from C4, beats]
+const tune=[[7,1.5],[9,.5],[7,1],[4,3],[7,1.5],[9,.5],[7,1],[4,3],[14,2],[14,1],[11,3],[12,2],[12,1],[7,3],
+[9,2],[9,1],[12,1.5],[11,.5],[9,1],[7,1.5],[9,.5],[7,1],[4,3],[9,2],[9,1],[12,1.5],[11,.5],[9,1],[7,1.5],[9,.5],[7,1],[4,3],
+[14,2],[14,1],[17,1.5],[14,.5],[11,1],[12,3],[16,3],[12,1],[7,1],[4,1],[7,1.5],[5,.5],[2,1],[0,5]];
+let ac,out,timer,i=0,playing=false;
+function note(){
+  const [n,beats]=tune[i],t=ac.currentTime;
+  [[1,.16],[2,.04]].forEach(([mult,vol])=>{
+    const o=ac.createOscillator(),g=ac.createGain();
+    o.frequency.value=261.63*2**(n/12)*mult;
+    g.gain.setValueAtTime(0,t);
+    g.gain.linearRampToValueAtTime(vol,t+.03);
+    g.gain.exponentialRampToValueAtTime(.001,t+beats*.55+.8);
+    o.connect(g).connect(out);o.start(t);o.stop(t+beats*.55+.9);
+  });
+  i=(i+1)%tune.length;
+  timer=setTimeout(note,beats*550+(i?0:2000));
+}
+function setMusic(on){
+  playing=on;clearTimeout(timer);
+  $('music').textContent=on?'❚❚ Pause music':'♪ Play music';
+  $('music').setAttribute('aria-pressed',on);
+  if(!on){if(out)out.disconnect();return}
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  ac.resume();
+  out=ac.createGain();out.connect(ac.destination);
+  note();
+}
+$('music').onclick=()=>setMusic(!playing);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)setMusic(false)});
+</script>
+</body>
+</html>
